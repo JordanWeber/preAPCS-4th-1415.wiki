@@ -1,6 +1,6 @@
 **What is computer science?**
     
--Computer science is writing code and working on computers to make them perform a function that does the required actions
+-Computer science is writing code and working on computers to make them perform a function that does the actions you desire
 
 **What are the advantages of writing programs?**
     
