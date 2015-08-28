@@ -8,6 +8,4 @@
 
 **What is the philosify for Linux and what implications does this have for programming?**
 
--Linux is usually looked at as the OS for programmers. Those who program very often will more than likely use 
-
-Linux over other Operating Systems.
+-Linux is usually looked at as the OS for programmers. Those who program very often will more than likely use Linux over other Operating Systems.
