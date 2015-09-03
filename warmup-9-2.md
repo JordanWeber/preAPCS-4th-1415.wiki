@@ -1,0 +1,3 @@
+**Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why? **
+
+-In this class, it will be expected that for every problem we encounter, we run through the 5 steps of problem solving, rather than just tinkering and trying different things until one of them magically works. We will be expected to tackle the problem from a logical point of view instead of just typing different programs out and seeing if one of them works.
